@@ -1,4 +1,4 @@
-# learn-resources
+# Awesome learn resources
 
 
 | Name                | Source                                                                                               | Cost |
